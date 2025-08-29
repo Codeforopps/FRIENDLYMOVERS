@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Friendly Movers — Ultra‑Premium Moving Experience</title>
+  <meta name="description" content="Licensed & insured movers for residential, commercial, and long‑distance. Precision packing, careful crews, modern trucks, and a concierge move experience." />
+  <meta property="og:title" content="Friendly Movers — Ultra‑Premium Moving Experience" />
+  <meta property="og:description" content="Modern, careful, and reliable. Call or email to get started." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1600&auto=format&fit=crop" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#ecfeff', 100: '#cffafe', 200: '#a5f3fc', 300: '#67e8f9',
+              400: '#22d3ee', 500: '#06b6d4', 600: '#0891b2', 700: '#0e7490', 800: '#155e75', 900: '#164e63'
+            }
+          },
+          fontFamily: {
+            display: ['Inter','system-ui','ui-sans-serif','Segoe UI']
+          },
+          boxShadow: {
+            glow: '0 10px 30px rgba(6,182,212,.25)',
+            glass: '0 1px 0 rgba(255,255,255,.6) inset, 0 20px 40px rgba(2,6,23,.08)'
+          },
+          backgroundImage: {
+            noise: "url('data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"160\" height=\"160\" viewBox=\"0 0 160 160\"%3E%3Cfilter id=\"n\"%3E%3CfeTurbulence type=\"fractalNoise\" baseFrequency=\"0.6\" numOctaves=\"2\" stitchTiles=\"stitch\"/%3E%3CfeColorMatrix type=\"saturate\" values=\"0\"/%3E%3C/filter%3E%3Crect width=\"100%25\" height=\"100%25\" filter=\"url(%23n)\" opacity=\"0.035\"/%3E%3C/svg%3E')"
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.appear { opacity: 1; transform: none; }
+    .glass { backdrop-filter: blur(10px); background: linear-gradient(180deg, rgba(255,255,255,.75), rgba(255,255,255,.6)); }
+    .mesh {
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.35), transparent 60%),
+                  radial-gradient(1000px 600px at 110% 10%, rgba(14,165,233,.35), transparent 60%);
+    }
+    .blob {
+      filter: blur(40px); opacity:.35; pointer-events:none;
+      background: conic-gradient(from 90deg at 50% 50%, #0ea5e9, #22d3ee, #67e8f9, #0ea5e9);
+      animation: spin 18s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(1turn) }}
+    .shine { position: relative; }
+    .shine:after { content:''; position:absolute; inset:-1px; border-radius:inherit; background: linear-gradient(120deg, rgba(255,255,255,.6), rgba(255,255,255,0) 40%); mask: linear-gradient(#fff, transparent 60%); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
+    "name": "Friendly Movers",
+    "url": "https://www.example.com/",
+    "telephone": "+1-555-123-4567",
+    "image": "https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1200&auto=format&fit=crop",
+    "address": {"@type":"PostalAddress","streetAddress":"123 Main St","addressLocality":"Your City","addressRegion":"TX","postalCode":"75000","addressCountry":"US"},
+    "areaServed": "Dallas–Fort Worth Metroplex",
+    "sameAs": ["https://www.facebook.com/","https://www.instagram.com/"]
+  }
+  </script>
+</head>
+<body class="font-display text-slate-800 bg-white bg-noise">
+  <!-- Decorative blobs -->
+  <div class="blob fixed -z-10 -top-40 -left-40 w-[52rem] h-[52rem] rounded-full"></div>
+  <div class="blob fixed -z-10 -bottom-40 -right-40 w-[48rem] h-[48rem] rounded-full"></div>
+
+  <!-- Header / Premium Wix-style with logo -->
+  <header class="fixed top-0 inset-x-0 z-50 border-b border-slate-200/60 bg-white/70 backdrop-blur">
+    <div class="max-w-7xl mx-auto h-16 px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <!-- Custom SVG Logo: Friendly Movers monogram + wordmark -->
+        <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none" aria-label="Friendly Movers logo">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0ea5e9"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+          <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#lg)"/>
+          <path d="M18 40h28l4 6H14l4-6zm0-12h20a8 8 0 0 1 8 8v4H18V28z" fill="#fff" opacity=".95"/>
+          <circle cx="24" cy="46" r="3" fill="#fff"/><circle cx="40" cy="46" r="3" fill="#fff"/>
+        </svg>
+        <span class="font-extrabold tracking-tight text-slate-900 text-lg">Friendly <span class="text-sky-600">Movers</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#services" class="hover:text-sky-600">Services</a>
+        <a href="#why" class="hover:text-sky-600">Why Us</a>
+        <a href="#process" class="hover:text-sky-600">Process</a>
+        <a href="#gallery" class="hover:text-sky-600">Gallery</a>
+        <a href="#facebook" class="hover:text-sky-600">Facebook</a>
+        <a href="#reviews" class="hover:text-sky-600">Reviews</a>
+        <a href="#faq" class="hover:text-sky-600">FAQ</a>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full px-4 py-2 bg-sky-600 text-white hover:bg-sky-700 shadow-glow">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative pt-24 sm:pt-28">
+    <div class="absolute inset-0 -z-10 mesh">
+      <!-- Fullscreen slideshow background -->
+      <div id="heroSlides" class="w-full h-[86vh] md:h-[88vh]"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[78vh] flex items-center">
+      <div class="glass rounded-3xl p-6 sm:p-10 shadow-glass reveal">
+        <p class="uppercase tracking-widest text-xs sm:text-sm text-slate-700">Licensed • Insured • Five‑Star Rated</p>
+        <h1 class="mt-3 text-3xl sm:text-6xl font-extrabold text-slate-900 leading-tight">A Concierge‑Level <span class="text-sky-600">Move</span>, Without the Stress</h1>
+        <p class="mt-4 text-slate-700 max-w-2xl">We plan, protect, and execute every detail—so your home or office transitions flawlessly. Modern trucks. Friendly, background‑checked crews. Meticulous packing and placement.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="tel:+15551234567" class="rounded-xl px-6 py-3 bg-sky-600 text-white hover:bg-sky-700 shadow-glow">Call (555) 123‑4567</a>
+          <a href="mailto:hello@friendlymovers.com" class="rounded-xl px-6 py-3 bg-white border border-slate-200 hover:border-slate-300">Email Us</a>
+        </div>
+        <div class="mt-4 text-xs text-slate-600">USDOT #000000 • TX DMV #000000</div>
+      </div>
+    </div>
+    <!-- Floating badges -->
+    <div class="pointer-events-none select-none absolute inset-0 -z-0">
+      <div class="absolute top-16 right-10 hidden md:block">
+        <div class="rounded-2xl bg-white/80 backdrop-blur border border-slate-200 p-3 shadow-glow reveal">
+          <div class="text-xs text-slate-500">On‑Time Rate</div>
+          <div class="text-xl font-extrabold text-slate-900">99.2%</div>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-6 hidden sm:block">
+        <div class="rounded-2xl bg-white/80 backdrop-blur border border-slate-200 p-3 shadow-glow reveal">
+          <div class="text-xs text-slate-500">Items Protected</div>
+          <div class="text-xl font-extrabold text-slate-900">25,000+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / AS SEEN IN -->
+  <section class="py-10 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 sm:grid-cols-4 gap-6 items-center">
+      <div class="flex items-center gap-3 reveal">
+        <svg class="w-10 h-10 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 4v6c0 5-3 7-7 8-4-1-7-3-7-8V7l7-4z"/><path d="M9 12l2 2 4-4" stroke-width="2"/></svg>
+        <div>
+          <div class="font-semibold">Licensed & Insured</div>
+          <div class="text-xs text-slate-600">End‑to‑end coverage</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 reveal">
+        <svg class="w-10 h-10 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h18"/><path d="M7 12l-4 4 4 4"/><path d="M17 4l4 4-4 4"/></svg>
+        <div>
+          <div class="font-semibold">Local & Long‑Distance</div>
+          <div class="text-xs text-slate-600">Homes & offices</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 reveal">
+        <svg class="w-10 h-10 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <div>
+          <div class="font-semibold">Concierge Scheduling</div>
+          <div class="text-xs text-slate-600">We arrive when we say</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 reveal">
+        <svg class="w-10 h-10 text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 1l3 7h7l-5.5 4 2 7L12 16l-6.5 3 2-7L2 8h7z"/></svg>
+        <div>
+          <div class="font-semibold">5‑Star Reviews</div>
+          <div class="text-xs text-slate-600">Loved by customers</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-center reveal">Premium Services</h2>
+      <p class="text-center text-slate-600 mt-3 reveal">Everything you need from a careful, professional crew.</p>
+      <div class="mt-12 grid lg:grid-cols-3 gap-6">
+        <div class="rounded-3xl p-6 bg-white border border-slate-200 hover:shadow-xl transition reveal">
+          <img class="rounded-2xl mb-4 object-cover w-full h-48" src="https://images.unsplash.com/photo-1597098018061-9e495facac7f?q=80&w=1600&auto=format&fit=crop" alt="Crew wrapping furniture"/>
+          <h3 class="font-semibold text-lg">Residential Moves</h3>
+          <p class="text-sm text-slate-600 mt-1">Apartments, homes, townhomes & high‑rises handled with care.</p>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700">
+            <li class="before:content-['✓'] before:mr-2">Disassembly & reassembly</li>
+            <li class="before:content-['✓'] before:mr-2">TV & appliance handling</li>
+            <li class="before:content-['✓'] before:mr-2">Eco‑friendly supplies</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl p-6 bg-white border border-slate-200 hover:shadow-xl transition reveal">
+          <img class="rounded-2xl mb-4 object-cover w-full h-48" src="https://images.unsplash.com/photo-1581091014534-9be9c5a57a2d?q=80&w=1600&auto=format&fit=crop" alt="Moving truck exterior"/>
+          <h3 class="font-semibold text-lg">Commercial & Office</h3>
+          <p class="text-sm text-slate-600 mt-1">Minimal downtime with weekend & after‑hours availability.</p>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700">
+            <li class="before:content-['✓'] before:mr-2">IT & desk relocation</li>
+            <li class="before:content-['✓'] before:mr-2">COI on request</li>
+            <li class="before:content-['✓'] before:mr-2">Project coordination</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl p-6 bg-white border border-slate-200 hover:shadow-xl transition reveal">
+          <img class="rounded-2xl mb-4 object-cover w-full h-48" src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1600&auto=format&fit=crop" alt="Boxes stacked in home"/>
+          <h3 class="font-semibold text-lg">Packing & Labor</h3>
+          <p class="text-sm text-slate-600 mt-1">From full‑home packing to loading a truck or pod.</p>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700">
+            <li class="before:content-['✓'] before:mr-2">Fragile item care</li>
+            <li class="before:content-['✓'] before:mr-2">Labor‑only options</li>
+            <li class="before:content-['✓'] before:mr-2">Furniture assembly</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US / MARKETING COPY -->
+  <section id="why" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="reveal">
+        <h2 class="text-2xl sm:text-4xl font-extrabold">Why Homeowners & Brands Choose Us</h2>
+        <p class="mt-3 text-slate-600">We deliver a white‑glove experience with real‑time communication and predictable execution. From front‑door protection to final room placement, we sweat the details.</p>
+        <ul class="mt-6 space-y-3 text-sm text-slate-700">
+          <li class="before:content-['✓'] before:mr-2">Concierge scheduling, ETA texts, and crew photo before arrival</li>
+          <li class="before:content-['✓'] before:mr-2">Doorways, banisters, and floors protected at both locations</li>
+          <li class="before:content-['✓'] before:mr-2">Room‑by‑room inventory with labels for seamless placement</li>
+          <li class="before:content-['✓'] before:mr-2">Background‑checked, uniformed movers trained in specialty handling</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="rounded-3xl overflow-hidden shadow-xl relative">
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=1600&auto=format&fit=crop" alt="Family unpacking in new home" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS / TIMELINE -->
+  <section id="process" class="py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-center reveal">Our Moving Process</h2>
+      <div class="mt-12 grid md:grid-cols-4 gap-6">
+        <div class="p-6 bg-white rounded-3xl border border-slate-200 reveal">
+          <div class="text-xs uppercase tracking-widest text-slate-500">01</div>
+          <h3 class="font-semibold mt-1">Plan</h3>
+          <p class="text-sm text-slate-600 mt-2">We confirm inventory, access points, and special items. You’ll know exactly how move day will run.</p>
+        </div>
+        <div class="p-6 bg-white rounded-3xl border border-slate-200 reveal">
+          <div class="text-xs uppercase tracking-widest text-slate-500">02</div>
+          <h3 class="font-semibold mt-1">Protect</h3>
+          <p class="text-sm text-slate-600 mt-2">Entryways padded, floors covered, furniture wrapped and secured with eco pads and shrink‑wrap.</p>
+        </div>
+        <div class="p-6 bg-white rounded-3xl border border-slate-200 reveal">
+          <div class="text-xs uppercase tracking-widest text-slate-500">03</div>
+          <h3 class="font-semibold mt-1">Move</h3>
+          <p class="text-sm text-slate-600 mt-2">Smart loading sequence by room and weight, with clean trucks and the right equipment for the job.</p>
+        </div>
+        <div class="p-6 bg-white rounded-3xl border border-slate-200 reveal">
+          <div class="text-xs uppercase tracking-widest text-slate-500">04</div>
+          <h3 class="font-semibold mt-1">Place</h3>
+          <p class="text-sm text-slate-600 mt-2">Room‑by‑room placement and reassembly so you can settle in the same day, stress‑free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALIZATIONS -->
+  <section id="specializations" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-center reveal">Specializations</h2>
+      <p class="text-center text-slate-600 mt-3 reveal">Advanced capabilities for complex moves.</p>
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-3xl border bg-white reveal">
+          <h3 class="font-semibold">Restoration Pack‑Outs</h3>
+          <p class="text-sm text-slate-600 mt-2">Water/fire events documented with contents inventory and safe storage coordination.</p>
+        </div>
+        <div class="p-6 rounded-3xl border bg-white reveal">
+          <h3 class="font-semibold">Fine Art & Specialty Items</h3>
+          <p class="text-sm text-slate-600 mt-2">Pianos, safes, glass, and art with proper padding, crating, and handling paths.</p>
+        </div>
+        <div class="p-6 rounded-3xl border bg-white reveal">
+          <h3 class="font-semibold">Long‑Distance Logistics</h3>
+          <p class="text-sm text-slate-600 mt-2">Route planning, timing windows, and multi‑stop coordination across states.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY / GRID + LIGHTBOX -->
+  <section id="gallery" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-center reveal">Recent Work</h2>
+      <p class="text-center text-slate-600 mt-3 reveal">A peek at our crews, protection, and trucks in the field.</p>
+      <div id="galleryGrid" class="mt-10 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+      <!-- Lightbox Modal -->
+      <div id="lightbox" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-6">
+        <img id="lightboxImg" alt="Gallery image" class="max-h-[85vh] rounded-xl shadow-2xl"/>
+        <button id="lightboxClose" class="absolute top-6 right-6 text-white text-2xl" aria-label="Close">✕</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACEBOOK FEED (Page Plugin, height tuned for ~4 posts) -->
+  <section id="facebook" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-2xl sm:text-4xl font-extrabold reveal">From Our Facebook</h2>
+      <p class="mt-3 text-slate-600 reveal">Shows your Page's most recent posts. Replace the URL to yours.</p>
+      <div class="mt-10 flex justify-center reveal">
+        <div class="w-full max-w-5xl">
+          <div id="fb-root"></div>
+          <div class="fb-page" data-href="https://www.facebook.com/facebook" data-tabs="timeline" data-width="" data-height="900" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false"></div>
+          <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0" nonce="fb"></script>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-center reveal">Customer Reviews</h2>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 border rounded-3xl bg-white reveal"><p class="text-slate-700">“The crew was punctual, careful, and upbeat. Zero stress.”</p><div class="mt-2 text-sm text-slate-500">— Jane D., Dallas</div></div>
+        <div class="p-6 border rounded-3xl bg-white reveal"><p class="text-slate-700">“They handled our restoration pack‑out and inventory flawlessly.”</p><div class="mt-2 text-sm text-slate-500">— Carlos M., Plano</div></div>
+        <div class="p-6 border rounded-3xl bg-white reveal"><p class="text-slate-700">“Furniture wrapped, floors protected, everything placed perfectly.”</p><div class="mt-2 text-sm text-slate-500">— Emily R., Wylie</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-center reveal">Frequently Asked Questions</h2>
+      <div class="mt-8 divide-y divide-slate-200 border rounded-3xl">
+        <details class="group p-6 reveal"><summary class="flex cursor-pointer items-center justify-between text-sm font-semibold">Are you licensed and insured?<span class="ml-4 group-open:rotate-180 transition">⌄</span></summary><p class="mt-2 text-sm text-slate-600">Yes. We carry commercial auto, cargo, and general liability. Additional valuation options available on request.</p></details>
+        <details class="group p-6 reveal"><summary class="flex cursor-pointer items-center justify-between text-sm font-semibold">Do you handle specialty items?<span class="ml-4 group-open:rotate-180 transition">⌄</span></summary><p class="mt-2 text-sm text-slate-600">Absolutely—pianos, safes, fine art, glass, and custom crating are handled by trained team members.</p></details>
+        <details class="group p-6 reveal"><summary class="flex cursor-pointer items-center justify-between text-sm font-semibold">How should I prepare before move day?<span class="ml-4 group-open:rotate-180 transition">⌄</span></summary><p class="mt-2 text-sm text-slate-600">Label rooms, set aside essentials, and note any tight stairwells or elevators. We’ll confirm all details beforehand.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-start">
+      <div class="reveal">
+        <h2 class="text-2xl sm:text-4xl font-extrabold">Contact Us</h2>
+        <p class="mt-3 text-slate-600">Tell us about your move and preferred date—we'll follow up quickly.</p>
+        <div class="mt-6 space-y-2 text-sm">
+          <div><strong>Phone:</strong> (555) 123‑4567</div>
+          <div><strong>Email:</strong> hello@friendlymovers.com</div>
+          <div><strong>Office:</strong> 123 Main St, Your City, TX 75000</div>
+          <div><strong>Hours:</strong> Mon–Sat 8am–8pm</div>
+          <div class="text-xs text-slate-500">USDOT #000000 • TX DMV #000000</div>
+        </div>
+      </div>
+      <div class="reveal p-6 rounded-3xl border bg-white/70 backdrop-blur">
+        <h3 class="font-semibold mb-2">Send a Message</h3>
+        <form id="contactForm" class="grid grid-cols-2 gap-4 text-sm" action="#">
+          <input name="name" placeholder="Name" required class="col-span-2 rounded-xl border p-2" />
+          <input name="phone" type="tel" placeholder="Phone" required class="col-span-2 rounded-xl border p-2" />
+          <input name="email" type="email" placeholder="Email" required class="col-span-2 rounded-xl border p-2" />
+          <input name="date" type="date" class="rounded-xl border p-2" />
+          <input name="from_zip" placeholder="From ZIP" class="rounded-xl border p-2" />
+          <input name="to_zip" placeholder="To ZIP" class="rounded-xl border p-2" />
+          <textarea name="message" rows="4" placeholder="Bedrooms, stairs, special items..." class="col-span-2 rounded-xl border p-2"></textarea>
+          <button class="col-span-2 px-6 py-3 bg-sky-600 text-white rounded-xl hover:bg-sky-700" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 bg-white border-t border-slate-200 text-center relative">
+    <p class="text-sm text-slate-600">© <span id="year"></span> Friendly Movers. All rights reserved.</p>
+    <a href="#contact" class="fixed bottom-6 right-6 rounded-full px-5 py-3 bg-sky-600 text-white shadow-glow">Contact</a>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Intersection Observer for reveal animations
+    const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('appear'); }) },{ threshold:.12 });
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    // HERO slideshow images (free stock photos)
+    const HERO_IMAGES = [
+      'https://images.unsplash.com/photo-1597098018061-9e495facac7f?q=80&w=2400&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1581091014534-9be9c5a57a2d?q=80&w=2400&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=2400&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1589842553091-7f5d6f03c8d0?q=80&w=2400&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=2400&auto=format&fit=crop'
+    ];
+
+    // Build hero slides as absolutely positioned layers for crossfade
+    (function(){
+      const host = document.getElementById('heroSlides');
+      HERO_IMAGES.forEach((src,i)=>{
+        const img = document.createElement('div');
+        img.style.backgroundImage = `url(${src})`;
+        img.style.backgroundSize = 'cover';
+        img.style.backgroundPosition = 'center';
+        img.className = 'absolute inset-0 transition-opacity duration-1000';
+        img.style.opacity = i===0 ? '1' : '0';
+        host.appendChild(img);
+      });
+      let idx = 0; const slides = host.children;
+      setInterval(()=>{
+        slides[idx].style.opacity = '0';
+        idx = (idx+1)%slides.length;
+        slides[idx].style.opacity = '1';
+      }, 6000);
+    })();
+
+    // Gallery images (lots of stock photos of moving and trucks)
+    const GALLERY = [
+      'https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1597098018061-9e495facac7f?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1581091014534-9be9c5a57a2d?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1624382923269-2e7f2e7db6d8?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1617196038704-4e7bb1c2a6a3?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1589923188900-35df2b9a89b9?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1604147706285-7e2c68d03d53?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1615874959474-d6092cabcdfd?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1616627563069-8c50eecf80bd?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=1600&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1604147000567-cd38e97b0f3b?q=80&w=1600&auto=format&fit=crop'
+    ];
+
+    // Inject gallery grid and wire lightbox
+    (function(){
+      const grid = document.getElementById('galleryGrid');
+      GALLERY.forEach(src=>{
+        const wrap = document.createElement('div');
+        wrap.className = 'overflow-hidden rounded-2xl border border-slate-200 bg-white group hover:shadow-xl transition';
+        const img = document.createElement('img');
+        img.src = src; img.alt = 'Move photo';
+        img.className = 'w-full h-48 object-cover group-hover:scale-105 transition-transform duration-700';
+        wrap.appendChild(img);
+        wrap.addEventListener('click', ()=> openLightbox(src));
+        grid.appendChild(wrap);
+      });
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      const close = document.getElementById('lightboxClose');
+      window.openLightbox = (src)=>{ lbImg.src = src; lb.classList.remove('hidden'); lb.classList.add('flex'); };
+      const hide=()=>{ lb.classList.add('hidden'); lb.classList.remove('flex'); };
+      close.addEventListener('click', hide); lb.addEventListener('click', (e)=>{ if(e.target===lb) hide(); });
+      document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') hide(); });
+    })();
+
+    // Contact form -> opens email compose (no backend needed)
+    (function(){
+      const form = document.getElementById('contactForm');
+      form?.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const data = new FormData(form);
+        const lines = [...data.entries()].map(([k,v])=>`${k}: ${v}`).join('%0D%0A');
+        const subject = encodeURIComponent('New message — Friendly Movers');
+        const body = lines;
+        window.location.href = `mailto:hello@friendlymovers.com?subject=${subject}&body=${body}`;
+      });
+    })();
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
